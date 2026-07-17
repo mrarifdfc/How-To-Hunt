@@ -1,10 +1,10 @@
 Steps To Reproduce:
-1 — Navigate to : https://abc.com/forgot-password or it could be https://abc.com/reset-password
-2 — Enter the email of the victim
-3 — Intercept the request in burp suite
-4 — Send the request to the Intruder and clear payload positions
-5 — Use Null payloads and set the payload count to 100
-6 — Start attack
+ — Navigate to : https://abc.com/forgot-password or it could be https://abc.com/reset-password
+ — Enter the email of the victim
+ — Intercept the request in burp suite
+ — Send the request to the Intruder and clear payload positions
+ — Use Null payloads and set the payload count to 100
+ — Start attack
 
 
 Impact :
@@ -12,7 +12,7 @@ If the company is using any email service software API or some tool that has bee
 
 
 Mitigation :
-1 — IP Based Blocking
-2 — Captcha
-3 — Firewall
-4 — Reducing the number of API requests
+ — IP Based Blocking
+ — Captcha
+ — Firewall
+ — Reducing the number of API requests
